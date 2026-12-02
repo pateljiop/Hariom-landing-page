@@ -1001,3 +1001,5 @@ body.has-selected-world .p-nav,body.has-selected-world .p-footer{transition:back
 
 /* Patchbay live-preview art direction. */
 .theme-patchbay{--acid:#f3bd62;background:#111722;color:#edf0f5}.theme-patchbay .p-preview-nav,.theme-patchbay .p-preview-bottom{color:#b4c0d0}.theme-patchbay .p-preview-art{background:linear-gradient(145deg,#27364a,#151d2b);border:1px solid #53657f;box-shadow:0 12px 25px #0006}.theme-patchbay .p-preview-art:before,.theme-patchbay .p-preview-art:after{content:"";position:absolute;width:72%;height:2px;left:14%;top:42%;background:#e4b563;transform:rotate(24deg);box-shadow:0 28px #7ccbc1}.theme-patchbay .p-preview-art span{background:#f3bd62;color:#18202b;border-radius:50%;padding:12px}.theme-patchbay .p-preview-art i{color:#8ed1c7}
+
+body[data-world-page="patchbay"],body[data-landing-theme="patchbay"]{color:#edf0f5;background:#10131c}
