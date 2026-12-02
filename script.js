@@ -25,7 +25,8 @@
     ['blueprint', 'Blueprint Workshop', 'Technical drawings and build plans'],
     ['office', 'Office Tour', 'Explore a developer workspace'],
     ['netflix', 'Streaming Stories', 'A streaming-service-inspired layout'],
-    ['museum', 'Maker’s Museum', 'A curated exhibition of real projects']
+    ['museum', 'Maker’s Museum', 'A curated exhibition of real projects'],
+    ['patchbay', 'Patchbay', 'Modular signal paths and project connections']
   ];
   if (entry && entryOptions && enterButton) {
     let chosen = null;
@@ -242,6 +243,7 @@
       office: ['HARIOM PATEL / PROFILE','WELCOME TO MY WORKSPACE','Step inside my\ndigital workspace.','Take a guided tour through my developer desk, project wall, tools and workbench.','START THE TOUR ↗','DESK · PROJECT WALL · WORKBENCH','A workspace-first composition inspired by a developer’s digital office.'],
       netflix: ['H / ORIGINALS','A HARIOM BUILDS ORIGINAL SERIES','Ideas become\noriginals.','Every project has a story. Explore the builds, experiments and lessons behind each release.','▶ PLAY THE INTRO','SEASON 01 · REAL PROJECTS','A streaming-inspired cinematic portfolio, not affiliated with Netflix.'],
       museum: ['H / THE MAKER’S MUSEUM','AN ONGOING COLLECTION · PRAYAGRAJ','A collection of useful things.','Enter a small digital museum of real projects, with exhibit notes on what each build explores and where to inspect it.','ENTER THE EXHIBITION ↗','HARIOM PATEL / COLLECTION 001','A museum-inspired portfolio with warm limestone, forest-green rooms, brass accession labels and sculptural project plinths.'],
+      patchbay: ['H / PATCHBAY','HARIOM PATEL · MODULAR BUILD PRACTICE','Ideas are signals.\\nMake them connect.','A modular signal-flow view of real projects, shared principles and the decisions that connect the work.','TRACE THE SIGNAL ↗','PATCH MATRIX / PROJECTS + PROCESS','A modular audio patchbay metaphor with routed cables, channel strips, hardware labels and a signal-chain hierarchy.'],
     };
     const renderTemplate = id => {
       const button = buttons.find(item => item.dataset.template === id);
@@ -434,6 +436,7 @@
       pixel:{label:'QUEST BOARD / WORLD 01',title:'Choose your<br><span>next quest.</span>',intro:'Three destinations. Pick a quest and jump into the real project.',items:[['QUEST 01','Explore Haryomix','Visit the student workspace.','https://haryomix.eu.cc'],['QUEST 02','Inspect Hariom AI','Read the agent source.','https://github.com/pateljiop/hariom-ai'],['QUEST 03','Visit Portfolio','Explore the maker’s home base.','https://hariom-portfolio.pages.dev']]},
       future:{label:'SPATIAL WORKSHOP / OBJECT INDEX',title:'Ideas with<br><span>some dimension.</span>',intro:'A spatial-feeling index of real work. Select an object to open its destination.',items:[['OBJECT 01','Haryomix','Student workspace experiment.','https://haryomix.eu.cc'],['OBJECT 02','Hariom AI','Personal agent systems.','https://github.com/pateljiop/hariom-ai'],['OBJECT 03','Portfolio','A living development space.','https://hariom-portfolio.pages.dev']]},
       office:{label:'WORKSPACE TOUR / SELECT A ZONE',title:'Welcome to my<br><span>digital workbench.</span>',intro:'Explore four zones in the workspace. Select a zone to reveal what belongs there; use the links to open the real projects.',items:[['01','The Desk','My day-to-day workflow: plan, build, test and improve.','#about'],['02','Project Wall','Haryomix and Hariom AI, the two main builds.','#projects'],['03','The Lab','Experiments, tools and engineering notes.','#lab'],['04','The Library','Notes, references and learning log.','#notes']]},
+      patchbay:{label:'PATCH MATRIX / SIGNAL ROUTING',title:'Connect the parts.<br><span>Verify the output.</span>',intro:'A modular map of real projects and the shared build principles behind them. The routes are a visual metaphor, not live integrations.',items:[['CH 01 / PRODUCT','Haryomix','Student workspace · live site','https://haryomix.eu.cc'],['CH 02 / AUTOMATION','Hariom AI','Personal assistant · source repository','https://github.com/pateljiop/hariom-ai'],['CH 03 / PERSONAL WEB','Portfolio','Projects and process · source','https://github.com/pateljiop/Hariom-Professional-Portfolio']]},
       netflix:{label:'HARIOM BUILDS ORIGINALS / SEASON 01',title:'A portfolio of<br><span>ongoing stories.</span>',intro:'Choose a title from the current season. Each episode opens a real project, not a fake video player.',items:[['S01 · E01','Haryomix: The Workspace','A student product experiment.','https://haryomix.eu.cc'],['S01 · E02','Hariom AI: Human in the Loop','An agent with approval gates.','https://github.com/pateljiop/hariom-ai'],['S01 · E03','The Personal Web','Building a home for the work.','https://hariom-portfolio.pages.dev']]}
     };
     const data = worldModules[worldPage];
