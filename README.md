@@ -11,7 +11,7 @@ A personal website for Hariom Patel: BCA student, developer, and independent bui
 - Shareable Builder DNA mini-quiz with three archetypes, reproducible result links, and no backend
 - Build Quest: a three-decision product-reliability scenario with trade-off explanations and a copyable local decision trail
 - Visitor-specific three-stop portfolio routes for recruiters, developers and curious explorers, inspired by the reference portfolio profile selector
-- Landing Studio with 20 selectable art directions, a live interactive preview, and a full page for each direction. Blueprint Workshop adds a technical drawing-board direction, while Maker’s Museum presents the same real projects as a curated exhibition with CSS-built sculptural displays
+- Landing Studio with 21 selectable art directions, a live interactive preview, and a full page for each direction. Blueprint Workshop adds a technical drawing-board direction, while Maker’s Museum presents the same real projects as a curated exhibition with CSS-built sculptural displays
 - Quick Jump command palette with searchable section navigation using Ctrl/⌘ + K
 - Project Autopsy case studies: problem, design choice, evidence, and limitations
 - Small interactive Build Lab with Focus, Explore, and Debug modes
@@ -68,3 +68,8 @@ Blueprint Workshop is a technical drawing-board direction rather than another pa
 ## New concept: Maker’s Museum
 
 Maker’s Museum treats the portfolio as a small, ongoing exhibition rather than a dashboard or a technical diagram. It uses a forest-green gallery shell, warm limestone display room, brass accession labels, CSS-built sculptural plinths, and a three-exhibit collection for Haryomix, Hariom AI, and the developer portfolio. The exhibit notes describe each project’s real intent and link to its actual destination; they do not imply that every planned feature is complete. The artwork is CSS illustration, not a screenshot. The concept is available in the entry selector and Landing Studio live preview and opens worlds/museum.html.
+
+
+## New concept: Patchbay
+
+Patchbay is a modular signal-flow direction, distinct from Blueprint Workshop's drafting-board schematic and Maker’s Museum's curated gallery. It uses a dark hardware-inspired control surface, labelled channel strips, routed SVG cable paths, jack details and a four-stage signal workflow. The channels point to Hariom's real Haryomix student workspace, Hariom AI personal-assistant experiment, and developer portfolio; the final bus represents the build/verify method. Cable routes are illustrative and do not claim live product integrations or telemetry. Patchbay is selectable in the entry experience and Landing Studio live preview, with a dedicated responsive page at `worlds/patchbay.html`. It includes native links, a skip link, labelled navigation, and reduced-motion handling for cable animation.
