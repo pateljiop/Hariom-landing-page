@@ -11,7 +11,7 @@ A personal website for Hariom Patel: BCA student, developer, and independent bui
 - Shareable Builder DNA mini-quiz with three archetypes, reproducible result links, and no backend
 - Build Quest: a three-decision product-reliability scenario with trade-off explanations and a copyable local decision trail
 - Visitor-specific three-stop portfolio routes for recruiters, developers and curious explorers, inspired by the reference portfolio profile selector
-- Landing Studio with 21 selectable art directions, a live interactive preview, and a full page for each direction. Blueprint Workshop adds a technical drawing-board direction, while Maker’s Museum presents the same real projects as a curated exhibition with CSS-built sculptural displays
+- Landing Studio with 22 selectable art directions, a live interactive preview, and a full page for each direction. Blueprint Workshop adds a technical drawing-board direction, while Maker’s Museum presents the same real projects as a curated exhibition with CSS-built sculptural displays
 - Quick Jump command palette with searchable section navigation using Ctrl/⌘ + K
 - Project Autopsy case studies: problem, design choice, evidence, and limitations
 - Small interactive Build Lab with Focus, Explore, and Debug modes
@@ -57,7 +57,7 @@ The Build Atlas is an original, lightweight project map inspired by the broader 
 
 ## Validation status
 
-The `qa-check.py` source check validates the homepage and all 20 themed pages, selector/page parity, preview hooks, duplicate IDs, in-page anchors, local assets, landmarks, and required responsive/reduced-motion styles. Run `python3 qa-check.py` and `node --check script.js` from the repository root. No live deployment, real-device browser session, automated accessibility audit, or Lighthouse/PageSpeed run has been completed. This remains a working branch, not a claim of verified production readiness.
+The `qa-check.py` source check validates the homepage and all 22 themed pages, selector/page parity, preview hooks, duplicate IDs, in-page anchors, local assets, landmarks, and required responsive/reduced-motion styles. Run `python3 qa-check.py` and `node --check script.js` from the repository root. No live deployment, real-device browser session, automated accessibility audit, or Lighthouse/PageSpeed run has been completed. This remains a working branch, not a claim of verified production readiness.
 
 
 ## New concept: Blueprint Workshop
