@@ -1003,3 +1003,46 @@ body.has-selected-world .p-nav,body.has-selected-world .p-footer{transition:back
 .theme-patchbay{--acid:#f3bd62;background:#111722;color:#edf0f5}.theme-patchbay .p-preview-nav,.theme-patchbay .p-preview-bottom{color:#b4c0d0}.theme-patchbay .p-preview-art{background:linear-gradient(145deg,#27364a,#151d2b);border:1px solid #53657f;box-shadow:0 12px 25px #0006}.theme-patchbay .p-preview-art:before,.theme-patchbay .p-preview-art:after{content:"";position:absolute;width:72%;height:2px;left:14%;top:42%;background:#e4b563;transform:rotate(24deg);box-shadow:0 28px #7ccbc1}.theme-patchbay .p-preview-art span{background:#f3bd62;color:#18202b;border-radius:50%;padding:12px}.theme-patchbay .p-preview-art i{color:#8ed1c7}
 
 body[data-world-page="patchbay"],body[data-landing-theme="patchbay"]{color:#edf0f5;background:#10131c}
+
+/* Departure Board — transit wayfinding concept. */
+.theme-departure{--preview-bg:#e8e6df;--preview-fg:#17252c;--preview-muted:#52636a;--preview-accent:#d35b36;background:var(--preview-bg);color:var(--preview-fg);font-family:'DM Sans',sans-serif}
+.theme-departure .p-preview-nav,.theme-departure .p-preview-bottom{border-color:#aab5b1;color:#43545a}
+.theme-departure .p-preview-hero{position:relative;margin:12px;padding:24px 18px 22px;background:#17252c;color:#f3f1e9;border:1px solid #53656a;overflow:hidden}
+.theme-departure .p-preview-hero:after{content:"01  ━━━━━  02  ━━━━━  03";position:absolute;right:10px;bottom:9px;color:#f0b44b;font:8px 'DM Mono',monospace;letter-spacing:.1em}
+.theme-departure .p-preview-hero h3{font:700 clamp(30px,4.4vw,48px)/.98 'Space Grotesk';letter-spacing:-.06em}
+.theme-departure .p-preview-hero>a{background:#d35b36;color:#fff}
+.theme-departure .p-preview-art{top:65px;right:12px;width:32%;height:160px;border-radius:2px;background:repeating-linear-gradient(180deg,#263941 0 27px,#344a50 27px 29px);border:5px solid #d9d5c9;box-shadow:7px 8px 0 #9ba6a0}
+.theme-departure .p-preview-art:before{content:"HMX  →";position:absolute;top:20%;left:10%;color:#f5c45f;font:9px 'DM Mono',monospace}
+.theme-departure .p-preview-art:after{content:"AI   →";position:absolute;top:48%;left:10%;color:#79c6b2;font:9px 'DM Mono',monospace}
+.theme-departure .p-preview-art span{display:none}
+.theme-departure .p-preview-art i{position:absolute;right:12%;bottom:10%;color:#f5c45f}
+body[data-landing-theme="departure"]{--bg:#e8e6df;--paper:#17252c;--muted:#52636a;--line:#c2c9c3;--acid:#d35b36;background:#e8e6df;color:#17252c}
+.departure-board{margin:36px auto 80px;max-width:1180px;padding:clamp(18px,4vw,48px);background:#17252c;color:#f3f1e9;border:1px solid #52666b;box-shadow:0 24px 55px #18282a22}
+.departure-board-head{display:flex;justify-content:space-between;gap:12px;align-items:center;padding-bottom:16px;border-bottom:1px solid #52666b;font:10px 'DM Mono',monospace;letter-spacing:.13em;color:#d9dfd8}
+.departure-board-head strong{color:#f2bd59;font-weight:500}
+.departure-board h2{font:700 clamp(34px,6vw,72px)/.98 'Space Grotesk';letter-spacing:-.065em;margin:35px 0 12px}
+.departure-board h2 span{color:#f2bd59}
+.departure-board-intro{max-width:610px;color:#bdc8c5;font-size:13px;line-height:1.8}
+.departure-columns{display:grid;grid-template-columns:1fr auto;gap:12px;margin:36px 0 0;padding:10px 14px;background:#d7ded8;color:#26383c;font:9px 'DM Mono',monospace;letter-spacing:.12em}
+.departure-row{display:grid;grid-template-columns:86px minmax(0,1fr) 110px 90px;gap:14px;align-items:center;padding:19px 14px;border-bottom:1px solid #465a5e;text-decoration:none;color:#f3f1e9;transition:background .2s}
+.departure-row:hover{background:#243940}
+.departure-code{font:10px 'DM Mono',monospace;color:#f2bd59}
+.departure-destination{font:600 18px 'Space Grotesk'}
+.departure-detail{font-size:11px;color:#bdc8c5}
+.departure-platform{font:9px 'DM Mono',monospace;color:#9fd1c3;text-align:right}
+.departure-arrow{font-size:18px;text-align:right;color:#f2bd59}
+.departure-route{display:flex;align-items:center;gap:0;margin:30px 0 10px}
+.departure-route span{width:10px;height:10px;border:2px solid #f2bd59;border-radius:50%;background:#17252c;flex:none}
+.departure-route i{height:2px;flex:1;background:#627c78}
+.departure-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:25px;color:#aabbb7;font:9px 'DM Mono',monospace;letter-spacing:.1em}
+:is(html[data-world-page="departure"],body[data-landing-theme="departure"]) :is(a,button):focus-visible{outline:3px solid #f2bd59;outline-offset:4px}
+@media(max-width:640px){
+ .departure-board{margin:20px 12px 50px;padding:18px 12px}
+ .departure-row{grid-template-columns:62px minmax(0,1fr) 66px;gap:9px;padding:16px 8px}
+ .departure-row .departure-detail{grid-column:2;grid-row:2}
+ .departure-platform{grid-column:3;grid-row:1;text-align:right}
+ .departure-arrow{display:none}
+ .departure-destination{font-size:16px}
+ .departure-board-head{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.departure-row{transition:none}}
