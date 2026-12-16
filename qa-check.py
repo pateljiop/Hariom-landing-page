@@ -11,7 +11,7 @@ ERRORS = []
 EXPECTED_WORLDS = {
     "studio", "terminal", "editorial", "brutalist", "cinema", "minimal",
     "playful", "retro", "swiss", "neon", "nature", "dashboard",
-    "magazine", "mono", "pixel", "future", "blueprint", "office", "netflix", "museum", "patchbay",
+    "magazine", "mono", "pixel", "future", "blueprint", "office", "netflix", "museum", "patchbay", "departure",
 }
 
 class PageParser(HTMLParser):
