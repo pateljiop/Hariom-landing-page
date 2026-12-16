@@ -96,7 +96,7 @@ readme = (ROOT / "README.md").read_text(encoding="utf-8") if (ROOT / "README.md"
 if "const worlds = [" in js:
     block = js.split("const worlds = [", 1)[1].split("];", 1)[0]
     entry_worlds = set(re.findall(r"\['([a-z-]+)'", block))
-    if entry_worlds != EXPECTED_WORLDS: ERRORS.append("script.js: entry selector does not match the 20 page IDs")
+    if entry_worlds != EXPECTED_WORLDS: ERRORS.append("script.js: entry selector does not match the 22 page IDs")
 else: ERRORS.append("script.js: missing entry selector")
 if "const concepts = {" in js:
     block = js.split("const concepts = {", 1)[1].split("};", 1)[0]
@@ -109,7 +109,7 @@ for selector in (".p-template-layout", ".p-template-grid", ".p-template-preview"
     if selector not in css: ERRORS.append(f"styles.css: missing {selector}")
 for feature in ("template-open-world", "worlds/' + id + '.html"):
     if feature not in js: ERRORS.append(f"script.js: missing preview navigation behaviour {feature}")
-if "21 selectable" not in readme.lower(): ERRORS.append("README.md: document 20 selectable directions")
+if "21 selectable" not in readme.lower(): ERRORS.append("README.md: document 22 selectable directions")
 if "Blueprint Workshop" not in readme: ERRORS.append("README.md: document Blueprint Workshop")
 if "Maker’s Museum" not in readme: ERRORS.append("README.md: document Maker’s Museum")
 if "Patchbay" not in readme: ERRORS.append("README.md: document Patchbay")
