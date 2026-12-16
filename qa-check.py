@@ -103,13 +103,13 @@ if "const concepts = {" in js:
     preview_worlds = set(re.findall(r"^\s*([a-z-]+): \[", block, re.M))
     if preview_worlds != EXPECTED_WORLDS: ERRORS.append("script.js: live preview concept map does not match the 20 page IDs")
 else: ERRORS.append("script.js: missing preview concept map")
-for selector in (".p-template-layout", ".p-template-grid", ".p-template-preview", ".theme-blueprint", ".theme-museum", ".theme-patchbay",
-                 'data-world-page="blueprint"', 'data-landing-theme="blueprint"', 'data-world-page="museum"', 'data-landing-theme="museum"', 'data-world-page="patchbay"', 'data-landing-theme="patchbay"', '.p-museum-collection', '.p-museum-cards',
+for selector in (".p-template-layout", ".p-template-grid", ".p-template-preview", ".theme-blueprint", ".theme-museum", ".theme-patchbay", ".theme-departure",
+                 'data-world-page="blueprint"', 'data-landing-theme="blueprint"', 'data-world-page="museum"', 'data-landing-theme="museum"', 'data-world-page="patchbay"', 'data-landing-theme="patchbay"', 'data-world-page="departure"', 'data-landing-theme="departure"', '.p-museum-collection', '.p-museum-cards',
                  ":focus-visible", "prefers-reduced-motion", "@media(max-width:760px)"):
     if selector not in css: ERRORS.append(f"styles.css: missing {selector}")
 for feature in ("template-open-world", "worlds/' + id + '.html"):
     if feature not in js: ERRORS.append(f"script.js: missing preview navigation behaviour {feature}")
-if "21 selectable" not in readme.lower(): ERRORS.append("README.md: document 22 selectable directions")
+if "22 selectable" not in readme.lower(): ERRORS.append("README.md: document 22 selectable directions")
 if "Blueprint Workshop" not in readme: ERRORS.append("README.md: document Blueprint Workshop")
 if "Maker’s Museum" not in readme: ERRORS.append("README.md: document Maker’s Museum")
 if "Patchbay" not in readme: ERRORS.append("README.md: document Patchbay")
